@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drone Videos - Επαγγελματικές Αεροφωτογραφίες με drone </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Drone Videos</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Αρχική</a></li>
+                <li><a href="#videos">Βίντεο</a></li>
+                <li><a href="#about">Σχετικά</a></li>
+                <li><a href="#contact">Επικοινωνία</a></li>
+            </ul>
+            <div class="font-size-controls">
+                <button id="fontDecrease" class="font-btn" title="Μείωση μεγέθους">A-</button>
+                <button id="fontReset" class="font-btn" title="Κανονικό μέγεθος">A</button>
+                <button id="fontIncrease" class="font-btn" title="Αύξηση μεγέθους">A+</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-side hero-left">
+                    <div class="hero-slideshow" id="leftSlideshow">
+                        <!-- Images will be loaded via JavaScript -->
+                    </div>
+                </div>
+                <div class="hero-content">
+                    <h1>Επαγγελματικές Αεροφωτογραφίες</h1>
+                    <p>Ανακαλύψτε τον κόσμο από ψηλά</p>
+                    <a href="#videos" class="cta-button">Δείτε τα Βίντεο</a>
+                </div>
+                <div class="hero-side hero-right">
+                    <div class="hero-slideshow" id="rightSlideshow">
+                        <!-- Images will be loaded via JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="videos" class="videos-section">
+            <div class="container">
+                <h2>Συλλογή Βίντεο</h2>
+                <div class="category-filters" id="categoryFilters">
+                    <!-- Category buttons will be loaded here via JavaScript -->
+                </div>
+                <div class="video-grid" id="videoGrid">
+                    <!-- Videos will be loaded here via JavaScript -->
+                    <!-- Example video - replace with your own -->
+                    <!-- 
+                    <div class="video-item" data-video="videos/your-video-1.mp4">
+                        <div class="video-thumbnail">
+                            <video muted>
+                                <source src="videos/your-video-1.mp4" type="video/mp4">
+                            </video>
+                            <div class="play-button">▶</div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Τίτλος Βίντεο 1</h3>
+                            <p>Περιγραφή του βίντεο</p>
+                        </div>
+                    </div>
+                    -->
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>Σχετικά</h2>
+                <p>Επαγγελματικές υπηρεσίες αεροφωτογραφίας και βιντεοσκόπησης με drone. 
+                Καθαρές εικόνες, καταπληκτικά σχέδια και μοναδικές προοπτικές.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>Επικοινωνία</h2>
+                <p>Για περισσότερες πληροφορίες, επικοινωνήστε μαζί μας</p>
+                <div class="contact-info">
+                    <p>📧 Email: <a href="mailto:dimitrioskaperonis@gmail.com">dimitrioskaperonis@gmail.com</a></p>
+                    <p>📱 Τηλέφωνο: <a href="tel:+30693458318">+30 6932458318</a></p>
+                    <p>▶️ YouTube: <a href="https://www.youtube.com/@drone4xplore" target="_blank">Επισκεφτείτε το κανάλι μας</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="videoContainer">
+                <iframe id="youtubeVideo" style="display: none;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <div id="youtubeFallback" style="display: none;">
+                    <div class="youtube-fallback-content">
+                        <p>Το βίντεο δεν επιτρέπει embedding. Κάντε κλικ για να το δείτε στο YouTube.</p>
+                        <a id="youtubeLink" href="#" target="_blank" class="youtube-link-button">▶ Ανοίξτε στο YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="video-details">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Drone Videos. Όλα τα δικαιώματα κατοχυρωμένα.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
