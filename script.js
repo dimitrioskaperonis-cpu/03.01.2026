@@ -70,7 +70,7 @@ const heroImages = [
     "images/dji_export_1666888682009.jpg",
     "images/DJI_20250818195944_0036_D.jpg",
     "images/dji_fly_20250818_202548_0053_1755972554136_photo.jpg",
-    "images/IMG_20220628_083630.jpg",
+    "images/IMG_20220628_083630.jpg"
     // Προσθέστε περισσότερες φωτογραφίες εδώ - προσθέστε κόμμα (,) στο τέλος της προηγούμενης γραμμής
     // "images/υδρογειος.jpg",
     // "images/dji_export_1685038096832.jpg",
